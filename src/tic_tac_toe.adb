@@ -19,6 +19,8 @@ begin
    Put_Line ("YOU WILL " & ASCII.ESC & "[31mNEVER" & ASCII.ESC &
             "[0m WIN AGAINST ME... BUT YOU CAN " & ASCII.ESC &
             "[32mTRY" & ASCII.ESC & "[0m!");
+   New_Line;
+   Put_Line ("X PLAYS FIRST.");
    New_Line (2);
    loop
       Put ("DO YOU WANT 'X' OR 'O'? ");
