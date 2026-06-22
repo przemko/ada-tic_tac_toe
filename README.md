@@ -2,19 +2,19 @@
 Tic-tac-toe game
 
 ### Compile
-`bash 
+```bash 
 cd src
 make
-`
+```
 
 ### Run
-`bash 
+```bash 
 cd src
 ./tic_tac_toe
-`
+```
 
 ### clean
-`bash
+```bash
 cd src
 make clean
-`
+```
