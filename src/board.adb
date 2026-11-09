@@ -63,11 +63,11 @@ package body Board is
       for I in 1 .. 9 loop
          Put (" ");
          if S (I) = -1 then
-            Put (ASCII.ESC & "[31;1m" & Q & ASCII.ESC & "[39;49m ");
+            Put (ASCII.ESC & "[31;1m" & Q & ASCII.ESC & "[39;49;0m ");
          elsif S (I) = 0 then
             Put (Character'Val (Character'Pos ('0') + I) & " ");
          else
-            Put (ASCII.ESC & "[32;1m" & P & ASCII.ESC & "[39;49m ");
+            Put (ASCII.ESC & "[32;1m" & P & ASCII.ESC & "[39;49;0m ");
          end if;
          if I = 3 or else I = 6 then
             New_Line;
